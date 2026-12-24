@@ -1,0 +1,49 @@
+---
+description: Matriz fija de evaluación en 5 ejes (1 a 10) y estructura obligatoria de diagnóstico y plan de acción.
+globs:
+  - "clientes/*/01-investigacion-y-planificacion/**"
+alwaysApply: false
+---
+
+# 02 — Framework de Auditoría Digital (5 Ejes)
+
+Toda auditoría debe evaluarse con la misma matriz estandarizada para que el servicio sea repetible, comparable y fácil de entender por dueños de comercios y PyMEs.
+
+## 1. Matriz Fija de Evaluación (Puntaje 1 a 10)
+
+Evaluar obligatoriamente estos 5 ejes con evidencia concreta extraída en la fase de investigación:
+
+| Eje | Qué evaluar | Escala |
+| --- | --- | --- |
+| **1. Identidad / Logo** | Claridad del logo, legibilidad en avatar pequeño (IG/Maps), diferenciación frente a competidores, paleta y tipografía reconocibles. | 1 a 10 |
+| **2. Web & Conversión** | Propuesta de valor en el primer pantallazo (above the fold), velocidad/mobile UX, claridad de servicios/precios, formularios y botón de WhatsApp/CTA sin fricción. | 1 a 10 |
+| **3. Instagram / Contenido / Reels** | Optimización de bio y link, frecuencia real, proporción de Reels vs. placas estáticas, calidad de ganchos/guiones, interacción y prueba social. | 1 a 10 |
+| **4. Reputación Local (Google Maps)** | Existencia y completitud de la ficha, calificación promedio, volumen y frescura de reseñas, respuestas del negocio y calidad de fotos. | 1 a 10 |
+| **5. Consistencia Visual** | Coherencia entre web, Instagram, Google Maps y WhatsApp/catálogo (tono de voz, colores, estilo fotográfico y promesas comerciales). | 1 a 10 |
+
+- Si un canal no existe, asignar puntaje **0/10** (o **1/10** si es solo un perfil vacío) con la etiqueta **"Canal ausente — Oportunidad prioritaria"**.
+- Calcular el **Puntaje Global** (promedio simple de los 5 ejes, sobre 10) y justificar cada nota en 2–4 bullets concretos basados en evidencia real.
+
+## 2. Entregables Obligatorios del Diagnóstico
+
+Todo diagnóstico debe incluir estas 3 secciones en orden:
+
+### A. Top 3 Fugas de Clientes Hoy
+Los 3 problemas concretos que hoy están haciendo perder consultas o ventas (ordenados por impacto comercial). Cada fuga debe explicar:
+- **Evidencia real** (qué se encontró exactamente).
+- **Impacto en el cliente potencial** (por qué se va o elige a la competencia).
+- **Solución directa**.
+
+### B. Quick Wins (Cambios en 7 Días)
+Entre 3 y 5 acciones de alto impacto y baja fricción que se pueden ejecutar en la primera semana (ej. optimizar bio y destacados de IG, corregir CTA de WhatsApp en mobile, reclamar/completar Google Maps, responder reseñas, ajustar titular principal de la landing).
+
+### C. Plan Recomendado a 30–90 Días
+Hoja de ruta dividida en:
+- **Días 1–30 (Base y conversión)**: ordenar identidad mínima, web/landing o ficha local y pilares de contenido.
+- **Días 31–60 (Tracción y consistencia)**: cadencia sostenida de Reels/contenido, prueba social, campañas o pauta (si aplica).
+- **Días 61–90 (Optimización y escala)**: medición de consultas/leads, iteración de piezas ganadoras y automatización básica.
+
+## 3. Tono y Estilo del Diagnóstico
+
+- Español rioplatense profesional y directo (claro para dueños de negocio, sin humo ni jerga innecesaria).
+- Sin consejos genéricos ("subí contenido de valor"): cada recomendación debe aterrizar al rubro, ciudad y hallazgos reales de la empresa.

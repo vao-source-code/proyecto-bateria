@@ -1,0 +1,42 @@
+---
+description: Reglas de arquitectura, SEO técnico, prerenderizado, accesibilidad y seguridad para landings en Angular dentro de 03-web/.
+globs:
+  - "clientes/*/03-web/**"
+alwaysApply: false
+---
+
+# 05 — Desarrollo Web: Landings en Angular (`03-web/`)
+
+Esta regla rige el desarrollo, auditoría y publicación de landings en Angular dentro de `clientes/<slug>/03-web/`.
+
+## 1. Arquitectura Angular Obligatoria
+
+- **Standalone Components por defecto**: evitar `NgModule` innecesarios; usar componentes `standalone: true`, `provideRouter`, `ChangeDetectionStrategy.OnPush` y Angular Signals (`signal`, `computed`) para estado local.
+- **Control Flow moderno**: usar `@if`, `@for` (con `track`) y `@switch` en plantillas.
+- **Base limpia por cliente**: clonar `clientes/_plantilla/03-web/` y personalizar nombre del proyecto, `SITE_ORIGIN`, rutas, metadatos SEO y tokens desde `../02-diseno/DESIGN.md`.
+- **Documentación y CLI**: usar los MCPs `angular-cli` y `context7` para consultar APIs actualizadas de Angular antes de introducir patrones deprecados.
+
+## 2. Conversión, Mobile-First y Consistencia Visual
+
+- **Tokens sincronizados**: importar y respetar los tokens definidos en `clientes/<slug>/02-diseno/DESIGN.md`.
+- **Above the fold claro**: H1 directo con propuesta de valor + CTA principal visible sin scroll (WhatsApp / formulario / turno) tanto en desktop como en mobile (`390x844`).
+- **Performance**: imágenes optimizadas (`loading="lazy"` fuera del fold, dimensiones explícitas para evitar CLS), fuentes con `display=swap`, sin librerías pesadas innecesarias.
+
+## 3. SEO Técnico, AI-SEO y Prerenderizado Estático
+
+Cada landing Angular debe incluir:
+- `scripts/prerender-routes.mjs` (patrón heredado de `landing_page_comusenias`) ejecutado en `npm run build` para generar HTML estático por ruta con `<title>`, `meta description`, `canonical`, Open Graph, Twitter Cards, `BreadcrumbList` JSON-LD y fallback semántico dentro de `<app-root>`.
+- Datos estructurados JSON-LD (`LocalBusiness`, `Organization`, `FAQPage`, `BreadcrumbList`) validados con el skill `schema`.
+- `robots.txt`, `sitemap.xml` y `llms.txt` en `src/` (copiados en `angular.json` assets).
+
+## 4. Skills y QA Obligatorios Antes de Entregar
+
+Antes de dar por terminada una landing, ejecutar verificación real con **Playwright MCP** + **Chrome DevTools MCP** (desktop y mobile `390x844`) y apoyarse en estos skills de `.agents/skills/`:
+- **UI/UX**: `ui-ux-pro-max`
+- **SEO & IA**: `seo-audit`, `ai-seo`, `schema`
+- **Mobile & Seguridad**: `mobile-audit`, `owasp-audit`, `secrets-audit`, `dependency-audit`, `privacy-engineering`
+
+## 5. Prohibiciones
+
+- Nunca commitear secretos, API keys ni credenciales privadas en el frontend (`secrets-audit`).
+- Nunca entregar una landing sin probar `npm run build` y validar consola limpia en desktop y mobile.

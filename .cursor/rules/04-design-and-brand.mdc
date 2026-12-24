@@ -1,0 +1,31 @@
+---
+description: Reglas de diseño, identidad visual, sistema DESIGN.md, piezas gráficas y contenido audiovisual (Remotion) para cada cliente.
+globs:
+  - "clientes/*/02-diseno/**"
+alwaysApply: false
+---
+
+# 04 — Diseño, Identidad Visual y Contenido Audiovisual (`02-diseno/`)
+
+Esta regla rige todo el trabajo creativo y visual dentro de `clientes/<slug>/02-diseno/`.
+
+## 1. Fuente Única de Verdad Visual: `DESIGN.md`
+
+Antes de diseñar piezas gráficas, videos o la landing web en `03-web/`, debe existir `clientes/<slug>/02-diseno/DESIGN.md` definiendo:
+1. **Identidad y Filosofía Visual**: tono de voz, personalidad de marca, diferenciadores del rubro.
+2. **Paleta de Colores Oficial**: tokens CSS (`--color-primary`, `--color-secondary`, `--surface-canvas`, `--color-ink`, `--color-on-surface-variant`, etc.) con contraste accesible **WCAG AA** mínimo (`>= 4.5:1` en texto normal).
+3. **Tipografía**: familia(s) oficial(es), pesos permitidos y escala jerárquica (H1, H2, cuerpo, etiquetas).
+4. **Componentes y Firma Visual**: estilo de botones (CTAs), tarjetas, radios de borde, sombras y estilo de iconografía/ilustraciones.
+5. **Reglas de Accesibilidad y Movimiento**: `:focus-visible` claro y respeto a `prefers-reduced-motion: reduce`.
+
+## 2. Skills Obligatorios del Área de Diseño
+
+- **UI/UX y Sistema de Diseño**: activar `.agents/skills/ui-ux-pro-max/SKILL.md` para definir paletas, tipografías, jerarquía y anti-patrones visuales.
+- **Lineamientos de Marca**: activar `.agents/skills/brand-guidelines/SKILL.md` al estructurar manuales o guías visuales.
+- **Videos, Reels y Motion Graphics (Remotion)**: si el cliente tiene un subproyecto audiovisual dentro de `02-diseno/` (ej. `video-<tema>/`), usar `.agents/skills/remotion-best-practices/SKILL.md` y los skills `remotion-*` correspondientes.
+
+## 3. Coherencia entre Investigación (`01`) y Web (`03`)
+
+- Todo diseño debe responder a los hallazgos reales de `01-investigacion-y-planificacion/02-auditoria-y-propuesta.md` (ejes **Identidad / Logo** y **Consistencia Visual**).
+- Al finalizar `DESIGN.md`, mantener sincronizados los tokens CSS con `clientes/<slug>/03-web/src/styles.scss` (o `styles.css`).
+- Nunca usar colores, fotos ni promesas que contradigan la realidad verificada del cliente.

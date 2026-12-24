@@ -1,0 +1,42 @@
+{
+  "fps": 30,
+  "totalDurationInFrames": 1293,
+  "totalDurationSec": 43.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "audio": "audio/scene-00-hook.mp3",
+      "audioDurationSec": 8.112,
+      "from": 0,
+      "durationInFrames": 257
+    },
+    {
+      "id": "tanque-kwh",
+      "audio": "audio/scene-01-tanque-kwh.mp3",
+      "audioDurationSec": 9.864,
+      "from": 257,
+      "durationInFrames": 310
+    },
+    {
+      "id": "alta-tension-vs-12v",
+      "audio": "audio/scene-02-alta-tension-vs-12v.mp3",
+      "audioDurationSec": 9.192,
+      "from": 567,
+      "durationInFrames": 290
+    },
+    {
+      "id": "arquitectura-bms",
+      "audio": "audio/scene-03-arquitectura-bms.mp3",
+      "audioDurationSec": 7.92,
+      "from": 857,
+      "durationInFrames": 252
+    },
+    {
+      "id": "cta",
+      "audio": "audio/scene-04-cta.mp3",
+      "audioDurationSec": 5.256,
+      "from": 1109,
+      "durationInFrames": 184
+    }
+  ]
+}

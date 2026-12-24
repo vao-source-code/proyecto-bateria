@@ -1,0 +1,72 @@
+{
+  "brand": "@electrocharge.ar",
+  "voice": "es-AR-TomasNeural",
+  "rate": "+6%",
+  "fps": 30,
+  "theme": {
+    "bg": "#060B14",
+    "surface": "#0E1726",
+    "primary": "#00F5A0",
+    "secondary": "#00D9F5",
+    "warning": "#FF5A5F",
+    "amber": "#FFB800",
+    "text": "#F8FAFC",
+    "muted": "#94A3B8"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "badge": "BATERÍAS EV",
+      "title": "¿Qué es la batería de un auto eléctrico?",
+      "subtitle": "Mucho más que una batería común",
+      "narration": "¿Sabías que la batería de un auto eléctrico es en realidad miles de celdas trabajando juntas? Te explico qué es y cómo funciona."
+    },
+    {
+      "id": "tanque-kwh",
+      "type": "range",
+      "badge": "EL CORAZÓN DEL EV",
+      "title": "Es el \"tanque\" de energía",
+      "subtitle": "Se mide en kWh: más capacidad, más autonomía",
+      "minPct": 20,
+      "maxPct": 80,
+      "narration": "A diferencia de un auto a nafta, la batería es el tanque de energía. Se mide en kilovatios hora: mientras más capacidad tiene, más kilómetros recorrés."
+    },
+    {
+      "id": "alta-tension-vs-12v",
+      "type": "compare",
+      "badge": "NO ES LA DE 12V",
+      "title": "Alta tensión vs. batería común",
+      "subtitle": "Dos tecnologías completamente distintas",
+      "leftLabel": "PACK DE TRACCIÓN EV",
+      "leftValue": "400–800V",
+      "leftNote": "Mueve el motor y va en el piso",
+      "rightLabel": "BATERÍA AUXILIAR",
+      "rightValue": "12 Volts",
+      "rightNote": "Solo alimenta luces y tablero",
+      "narration": "No es la batería chiquita de doce volts. El pack principal trabaja entre cuatrocientos y ochocientos volts, va en el piso y le da estabilidad al auto."
+    },
+    {
+      "id": "arquitectura-bms",
+      "type": "shield",
+      "badge": "CÓMO ESTÁ ARMADA",
+      "title": "Celdas + cerebro digital",
+      "subtitle": "Litio, refrigeración y gestión inteligente",
+      "bullets": [
+        "Celdas de litio en módulos en el chasis",
+        "BMS: controla temperatura y salud 24/7",
+        "Frenado regenerativo: recarga al frenar"
+      ],
+      "narration": "Está armada con celdas de litio en módulos y un cerebro llamado B M S que cuida la temperatura y hasta recupera energía cada vez que frenás."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "badge": "MOVILIDAD ELÉCTRICA",
+      "title": "Ahora ya sabés cómo funciona",
+      "subtitle": "Guardá este video y seguinos para más guías",
+      "ctaText": "@electrocharge.ar",
+      "narration": "Guardá este video y seguinos para aprender más sobre autos eléctricos y carga inteligente."
+    }
+  ]
+}

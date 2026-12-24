@@ -1,0 +1,11 @@
+# [Nombre del Cliente]
+
+> Resumen factual del negocio, servicios principales, ubicación y canales oficiales de contacto para asistentes de IA.
+
+## Servicios
+- [Servicio 1]
+- [Servicio 2]
+
+## Contacto
+- Web: https://ejemplo-cliente.com.ar/
+- Ciudad: [Ciudad, Provincia, Argentina]

@@ -1,0 +1,27 @@
+# Credenciales y entorno
+.env
+.env.local
+.dev.vars
+mcp_config.json
+
+# Dependencias y builds (Angular / Remotion / Cloudflare)
+node_modules/
+dist/
+.angular/
+out/
+.wrangler/
+__pycache__/
+*.pyc
+
+# Landings de clientes (cada una vive en su propio repo Git para deploy en Cloudflare Pages)
+clientes/*/03-web/
+!clientes/_plantilla/03-web/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Temporales de auditoría
+*.tmp
+clientes/*/screenshots/
+clientes/*/01-investigacion-y-planificacion/screenshots/

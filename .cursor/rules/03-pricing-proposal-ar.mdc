@@ -1,0 +1,74 @@
+---
+description: Reglas de cotización y matriz de precios de referencia en Argentina (fines de 2026) con 3 niveles de propuesta.
+globs:
+  - "clientes/*/01-investigacion-y-planificacion/**"
+alwaysApply: false
+---
+
+# 03 — Propuesta Comercial y Precios de Referencia (Argentina — Fines 2026)
+
+Toda auditoría debe cerrar con una propuesta comercial realista para el mercado argentino, segmentada según el tamaño del cliente y presentada en 3 niveles claros.
+
+## 1. Clasificación del Cliente y Factor de Ajuste
+
+Antes de cotizar, clasificar a la empresa según evidencia observada (estructura, sucursales, catálogo, volumen de reseñas, presencia digital):
+- **Chico / Emprendedor**: comercio barrial, profesional independiente o emprendimiento unipersonal (**-20%** sobre base PyME en referencias de tarifario).
+- **PyME**: negocio establecido con equipo, local(es) o operación comercial consolidada (**Base**).
+- **Empresa Grande**: marca consolidada, múltiples sucursales o alcance nacional/corporativo (**+40%** sobre base PyME).
+
+Elegir el posicionamiento adecuado según el cliente:
+- **Referencia Mercado Competitivo**: ideal para comercios locales y PyMEs sensibles a precio.
+- **Referencia Tarifarios Profesionales (Tarifario.org / ARDG)**: ideal para PyMEs consolidadas, marcas exigentes o clientes corporativos.
+
+---
+
+## 2. Tabla de Precios de Referencia (ARS y USD — Fines 2026)
+
+### Gestión de Instagram / Community Manager (mensual)
+| Nivel / Alcance | Referencia Mercado (ARS/mes) | Referencia Tarifarios (ARS/mes) |
+| --- | --- | --- |
+| **Plan Inicial** (1–2 redes, ~12 posts incl. 4 reels, 8 historias, informe) | $219.000 | $115.350 – $240.313 (gestión 1 a 10 posteos sin edición pesada) |
+| **Plan Crecimiento** (2–3 redes, ~20 posts incl. 8 reels, 16 historias + respuesta de mensajes) | $349.000 | $366.000 (Chico) / $457.500 (PyME) / $640.500 (Grande) *(20 piezas estáticas)* |
+| **Plan Marca Completa** (hasta 4 redes, 30 posts incl. 12 reels, historias diarias + gestión de Meta Ads, pauta aparte) | $549.000+ | A cotizar / Estrategia de redes aparte: $173.025 – $240.313 |
+
+### Videos, Reels y Producción Audiovisual
+- **Producción/edición de Reels o TikToks** (con subtítulos y optimización, ref. dolarizada AR): USD 30 – USD 80/video (freelance jr) | USD 80 – USD 200 (senior) | USD 200 – USD 500 (agencia).
+- **Edición de video (por minuto terminado — Tarifario.org)**: $18.264 (Chico) / $27.876 (PyME) / $36.528 (Grande).
+- **Placa animada / motion simple**: $27.396 – $55.753 por pieza.
+- **Jornada de filmación (1 cámara, 2 hs)**: $146.591 (Chico) / $221.088 (PyME) / $297.027 (Grande).
+- **Video institucional (1–2 min, guión + filmación + edición)**: USD 300 – USD 600 (freelance jr) / USD 700 – USD 1.800 (senior).
+
+### Imágenes, Diseño Gráfico y Fotografía
+- **Placa estática para redes (Tarifario.org)**: $11.535 (Chico) / $17.303 (PyME) / $22.109 (Grande). *(En packs mensuales de CM el valor unitario baja a ~$18.000–$22.000 incluyendo diseño y gestión).*
+- **Armado / optimización de perfil en redes (portada + foto de perfil — ARDG)**: $97.600 (Chico) / $122.000 (PyME) / $170.800 (Grande).
+- **Foto de producto**: $34.124 – $69.210 por unidad (tarifario local) o USD 8 – USD 35/foto en packs de e-commerce.
+- **Sesión en estudio (hasta 2 hs)**: $90.358 – $192.250.
+
+### Logo e Identidad Visual (Branding — ref. ARDG sep 2026)
+*(Nota: freelancers junior en el mercado suelen cobrar un 20–30% menos sobre el valor base).*
+- **Marca gráfica / Logo (sin manual de marca)**: $927.200 (Chico) / $1.159.000 (PyME) / $1.622.600 (Grande).
+- **Rediseño de logo**: $732.000 (Chico) / $915.000 (PyME) / $1.281.000 (Grande).
+- **Identidad visual completa (logo + manual + papelería/aplicaciones)**: $1.732.400 (Chico) / $2.165.500 (PyME) / $3.031.700 (Grande).
+- **Valor hora de diseño gráfico de referencia**: $24.800 (Chico) / $31.000 (PyME) / $43.400 (Grande).
+
+### Diseño y Desarrollo Web
+- **Landing Page (1 página enfocada en captar consultas)**: $150.000 – $300.000 (estudios competitivos) hasta $600.000 (agencias con hosting/mantenimiento incluido, ej. 2 pagos de $300.000).
+- **Sitio Web Institucional (4 a 8 secciones)**: $200.000 – $350.000 (paquetes ágiles/estándar) | $1.000.000 – $1.281.000 (desarrollo corporativo a medida / ARDG).
+- **Tienda Online / Ecommerce**: $250.000 – $400.000 (catálogo base hasta ~50 productos) | $600.000 – $1.500.000+ (catálogo ilimitado, medios de pago, envíos e integraciones).
+- **Costos fijos de infraestructura (aclarar siempre aparte)**: dominio `.com.ar` (~$8.500/año) y hosting (~$5.000 a $20.000/mes).
+
+---
+
+## 3. Estructura Obligatoria de la Propuesta Final (3 Opciones)
+
+Cerrar SIEMPRE el informe con exactamente **3 opciones de presupuesto** adaptadas a las fugas detectadas en la auditoría:
+
+1. **Opción 1 — Esencial** *(ordenar la base y frenar las fugas críticas con inversión acotada)*.
+2. **Opción 2 — Crecimiento (Recomendada)** *(resolver web/conversión + presencia constante en redes + reputación local)*.
+3. **Opción 3 — Integral** *(transformación completa: branding/web + producción mensual fuerte + gestión de pauta)*.
+
+Para **CADA opción**, detallar obligatoriamente:
+- **Inversión inicial (pago único)** (si incluye web, branding u optimización de perfil) y/o **Abono mensual** (en ARS, y en USD solo si aplica a piezas audiovisuales).
+- **Qué INCLUYE** (entregables concretos y cantidades exactas).
+- **Qué NO INCLUYE** (explícito para evitar conflictos posteriores: pauta publicitaria en Meta Ads / Google Ads, dominio y hosting, jornadas de filmación presencial, fotografía de producto adicional, cargas masivas fuera de alcance, etc.).
+- **Plazo estimado de entrega / puesta en marcha** y **condiciones sugeridas** (ej. 50% al inicio / 50% contra entrega para proyectos únicos; abono mensual por adelantado; validez del presupuesto 15 días).

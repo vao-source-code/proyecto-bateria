@@ -1,0 +1,45 @@
+/* Tokens sincronizados con ../02-diseno/DESIGN.md */
+:root {
+  --color-primary: #0f4c81;
+  --color-primary-deep: #093358;
+  --color-secondary: #16a34a;
+  --surface-canvas: #ffffff;
+  --surface-subtle: #f4f7fb;
+  --color-border: #dce4ef;
+  --color-ink: #111827;
+  --color-on-surface-variant: #4b5563;
+  --radius-card: 1rem;
+  --radius-btn: 0.75rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--surface-canvas);
+  color: var(--color-ink);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,34 @@
+---
+description: Protocolo obligatorio de investigación verificada (100% gratis, sin API keys) y reglas anti-alucinación para auditorías de empresas.
+globs:
+  - "clientes/*/01-investigacion-y-planificacion/**"
+alwaysApply: false
+---
+
+# 01 — Investigación Verificada y Anti-Alucinación (Modo Local / Manual)
+
+Este proyecto funciona **sin API keys ni servicios pagos** (sin Firecrawl ni Apify). Cuando se audite una empresa, seguí SIEMPRE este orden obligatorio y verificá cada dato antes de escribir conclusiones.
+
+## 1. Orden Obligatorio de Investigación
+
+1. **Sitio Web (Playwright MCP + Chrome DevTools MCP + lectura directa)**
+   - Usar **Playwright MCP** (o `curl` / lectura directa si no está conectado Playwright) para recorrer las páginas principales del sitio (Home, Servicios/Productos, Nosotros, Contacto) y extraer el copy real, títulos, propuesta de valor y CTAs.
+   - Inspeccionar el sitio en desktop y mobile (`390x844`): verificar primer pantallazo (*above the fold*), botón de WhatsApp, formularios y navegación real.
+   - Si está disponible **Chrome DevTools MCP**, registrar errores de consola, recursos rotos (4xx/5xx) y señales de velocidad de carga.
+2. **Instagram y Google Maps (Playwright + Relevamiento Manual Asistido)**
+   - Intentar revisar primero la ficha pública de **Google Maps** y el perfil público de **Instagram** mediante búsqueda web y/o **Playwright MCP**.
+   - **Protocolo de relevamiento manual**: si Instagram exige inicio de sesión o Google Maps bloquea la lectura completa, **detenerse y pedirle al usuario** los datos faltantes (o capturas de pantalla) usando la guía de `brief-input.md`:
+     - **Instagram**: seguidores, cantidad de posts, texto exacto de la bio, link en bio, fecha del último post y proporción aproximada de Reels vs. placas en los últimos 9–12 posts (o 2 capturas de pantalla del perfil y feed).
+     - **Google Maps**: puntaje promedio, total de reseñas, 2–3 reseñas recientes (positivas y negativas) y si el dueño responde (o 1 captura de la ficha).
+3. **Competidores Locales (2 a 3 referencias)**
+   - Buscar 2 a 3 competidores directos en la misma ciudad/zona y rubro mediante búsqueda web y/o Playwright MCP.
+   - Comparar propuesta de valor, presencia web, actividad observable en Instagram y reputación en Google Maps.
+
+## 2. Reglas Estrictas Anti-Alucinación
+
+- **PROHIBIDO inventar métricas**: nunca estimes ni inventes cantidad de seguidores, tasa de engagement, puntaje de Google Maps, visitas mensuales, errores técnicos o textos que no provengan directamente de una lectura real (Playwright, Chrome DevTools, búsqueda web o datos/capturas provistos manualmente por el usuario).
+- **Trazabilidad obligatoria**: todo dato numérico o hallazgo crítico debe quedar registrado primero en `clientes/<slug>/01-investigacion-y-planificacion/01-investigacion-raw.md` indicando la fuente (`Playwright`, `Chrome DevTools`, `Búsqueda Web`, `Aporte Manual del Usuario`) y la fecha.
+- **Manejo de canales inexistentes**: si un canal no existe tras búsqueda real (ej. no tiene sitio web, no tiene ficha de Google Maps o no tiene Instagram), marcalo explícitamente como:
+  > **Canal ausente — Oportunidad prioritaria**
+- **Manejo de bloqueos o datos pendientes**: si una red bloquea el acceso sin login y el usuario todavía no pasó los datos/capturas, marcarlo como *"Pendiente de verificación manual (IG/Maps bloqueado sin login)"* y jamás rellenar el vacío con suposiciones.
+- **Separación Hechos vs. Inferencias**: diferenciá siempre entre lo observado ("La home no tiene botón de WhatsApp visible en mobile") y la hipótesis comercial ("Esto puede generar fuga de consultas inmediatas").
